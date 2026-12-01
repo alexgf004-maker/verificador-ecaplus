@@ -757,8 +757,8 @@ Extrae los valores de la pantalla EcaPlus en la imagen y responde solo con el JS
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        model: 'claude-sonnet-4-5',
-        max_tokens: 2000,
+        model: 'claude-sonnet-5-5', // claude-sonnet-4-5 se retiró el 30/11/2026
+        max_tokens: 16000, // Sonnet 5.5 razona antes de responder y ese razonamiento cuenta dentro de max_tokens
         system: systemPrompt,
         messages: [{
           role: 'user',
